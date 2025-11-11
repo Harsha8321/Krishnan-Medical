@@ -1,0 +1,54 @@
+# .gitignore for sample_project_medical
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Environment and package files
+.env
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+*.swp
+*.swo
+
+# Streamlit cache
+.streamlit/
+
+# Data and model artifacts
+*.h5
+*.ckpt
+*.pth
+*.pt
+*.npz
+*.npy
+*.csv
+*.tsv
+*.xlsx
+*.log
+
+# Output folders
+output/
+results/
+logs/
+
+# VS Code
+.vscode/
+
+# Misc
+*.bak
+*.tmp
+
+# Ignore notebooks output
+notebooks/__pycache__/
+
+# Ignore model cache
+src/models/__pycache__/
+
+# Ignore data cache
+src/data/__pycache__/
